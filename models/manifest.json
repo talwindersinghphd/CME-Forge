@@ -1,0 +1,158 @@
+{
+  "format": "dgcs-lasco-bundle-v1",
+  "source_project": "C2_temporal_interpolation",
+  "checkpoints": {
+    "C2": {
+      "path": "models/c2_speed800_v1_joint/best.pt",
+      "sha256": "27fd3388f96351ac74101bba6aefab61be44970246344901bcaf8076af00b26f",
+      "bytes": 43459761,
+      "camera": "C2",
+      "source_checkpoint_sha256": "786b9c15b41ebcb473a92fbca885b74fdbdc1e792ac917b6f19f00cf891ebdb7",
+      "tensor_sha256": "9804a3dc721ce00dc0aa956717e0c5dd7a6b79f88d7528f18b759b43fc9da39d",
+      "best_step": 6000,
+      "checkpoint_variant": "raw",
+      "tensor_count": 204,
+      "tensor_bytes": 43406532,
+      "storage": "exact selected model_state; optimizer and alternate states omitted; no dtype conversion"
+    },
+    "C3": {
+      "path": "models/c3_speed800_v1_joint/best.pt",
+      "sha256": "5e4e3d68221817af471beaea5f7adfa99b7ab8d5bee33597f2870a118aec0e54",
+      "bytes": 43466855,
+      "camera": "C3",
+      "source_checkpoint_sha256": "8f3ee7d9451b6cef6e370ac7a3fc6bf81e3b95459a95541b5584abd44f7b4c9d",
+      "tensor_sha256": "044acefd7a4b108228e9f1cd4322c9f22ee9500344b5b4b205347fee6e814218",
+      "best_step": 60000,
+      "checkpoint_variant": "EMA",
+      "tensor_count": 204,
+      "tensor_bytes": 43406532,
+      "storage": "exact selected model_state; optimizer and alternate states omitted; no dtype conversion",
+      "source_checkpoint_path": "models/speed500_convergence_v1/c3/control800/best.pt",
+      "selection_study": "speed500_convergence_v1"
+    }
+  },
+  "source_files": {
+    "src/lasco/reference_math/lasco_astrometry.py": {
+      "source": "src/c2interp/reference_math/lasco_astrometry.py",
+      "source_sha256": "540dfd6eec329e18ac8753691c036b392b02e6b1830e9501f0aeab8d8bb0fc23",
+      "bundled_sha256": "540dfd6eec329e18ac8753691c036b392b02e6b1830e9501f0aeab8d8bb0fc23"
+    },
+    "src/lasco/reference_math/lasco_wcs.py": {
+      "source": "src/c2interp/reference_math/lasco_wcs.py",
+      "source_sha256": "ae63552ad588f6b649de8fcbdce3c3b75857f3f471e2d5ed7ad9f430e6afefec",
+      "bundled_sha256": "ae63552ad588f6b649de8fcbdce3c3b75857f3f471e2d5ed7ad9f430e6afefec"
+    },
+    "src/lasco/reference_math/__init__.py": {
+      "source": "src/c2interp/reference_math/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bundled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/lasco/reference_math/pointing.py": {
+      "source": "src/c2interp/reference_math/pointing.py",
+      "source_sha256": "0f1682ab0f16f0296b69c96ba1bddc0a2fa837cfa394b7e6d91b1f1b7e63701b",
+      "bundled_sha256": "0f1682ab0f16f0296b69c96ba1bddc0a2fa837cfa394b7e6d91b1f1b7e63701b"
+    },
+    "src/lasco/reference_math/lasco_spatial.py": {
+      "source": "src/c2interp/reference_math/lasco_spatial.py",
+      "source_sha256": "cf6601e93b85c0c1b26e824ef87799c8549e3d6f379c8c747e26f24324b13f12",
+      "bundled_sha256": "cf6601e93b85c0c1b26e824ef87799c8549e3d6f379c8c747e26f24324b13f12"
+    },
+    "src/lasco/reference_math/imagery.py": {
+      "source": "src/c2interp/reference_math/imagery.py",
+      "source_sha256": "ec7cfc85f9163e2daf2875757ad9d6addc9e9aeb6a9acfedb31d0c4d12ef5ba9",
+      "bundled_sha256": "ec7cfc85f9163e2daf2875757ad9d6addc9e9aeb6a9acfedb31d0c4d12ef5ba9"
+    },
+    "src/lasco/reference_math/lasco_calibration.py": {
+      "source": "src/c2interp/reference_math/lasco_calibration.py",
+      "source_sha256": "cc95b98c992ca2117d3c97b0c12eae864d35962e8bcbc23fe403b0d933086932",
+      "bundled_sha256": "cc95b98c992ca2117d3c97b0c12eae864d35962e8bcbc23fe403b0d933086932"
+    },
+    "src/lasco/reference_math/data/lasco_warp_lattice.json": {
+      "source": "src/c2interp/reference_math/data/lasco_warp_lattice.json",
+      "source_sha256": "863b82aca68de842c6283cde28b347918a6bc0362502f5a9e47a46a2eca1f8d0",
+      "bundled_sha256": "863b82aca68de842c6283cde28b347918a6bc0362502f5a9e47a46a2eca1f8d0"
+    },
+    "src/lasco/context_model.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/context_model.py",
+      "source_sha256": "7f8c8c85f165339416ee2f4e53cb530f336a0534d5de78d0894aca3975656135",
+      "bundled_sha256": "b0254f8d99fbf2e759e5a7c688b16751d1cf8c4ca178c604684393001d3d011e"
+    },
+    "src/lasco/transport.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/transport.py",
+      "source_sha256": "5e3735db6f3033485672c9a71deaa3c95595954c128b0178414f317ee172e06f",
+      "bundled_sha256": "1b31599ce2a6087c717bfb963ad9839f19bd0a0f7bbde4d6344cd5e4ca0da107"
+    },
+    "src/lasco/geometry.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/geometry.py",
+      "source_sha256": "288a025d4ad59cbeb302d129c9638497ab9c99ac6df526443ccbe75914414d37",
+      "bundled_sha256": "b9575dd5a8263fb9f005496a9defb154db3de8b6eea867f930b2d198773d79d5"
+    },
+    "src/lasco/rife_signed/refine.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/rife_signed/refine.py",
+      "source_sha256": "73c9d19f596c7df7e29e47d3290fc549342f9ddc6ae42088a78c9b676492a674",
+      "bundled_sha256": "73c9d19f596c7df7e29e47d3290fc549342f9ddc6ae42088a78c9b676492a674"
+    },
+    "src/lasco/rife_signed/__init__.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/rife_signed/__init__.py",
+      "source_sha256": "f4617676e5bb8c47b39e54850d4f0526f2f0003ccf7a08709a8d450bc8224843",
+      "bundled_sha256": "f4617676e5bb8c47b39e54850d4f0526f2f0003ccf7a08709a8d450bc8224843"
+    },
+    "src/lasco/rife_signed/IFNet_m.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/rife_signed/IFNet_m.py",
+      "source_sha256": "4fa4d84daa1c510d363d3642f5d1edf501c2bd86e3c965e0713483197f6eedc2",
+      "bundled_sha256": "4fa4d84daa1c510d363d3642f5d1edf501c2bd86e3c965e0713483197f6eedc2"
+    },
+    "src/lasco/rife_signed/operators.py": {
+      "source": "models/c2_speed800_v1_joint/source_snapshot/rife_signed/operators.py",
+      "source_sha256": "aff21e9d270b5f347aac912123211821ddb0ff7d1ab1719654d632c93e7c5dea",
+      "bundled_sha256": "aff21e9d270b5f347aac912123211821ddb0ff7d1ab1719654d632c93e7c5dea"
+    },
+    "src/lasco/native.py": {
+      "source": "src/c2interp/local_calibration.py",
+      "source_sha256": "17bdebe22f4f76f9a227ac1973555d12115eba1000dbabeff7f911838b676b9e",
+      "bundled_sha256": "80398fa576a0ebed044b04022c4eb695b59053b9aafd52e0275acd4dc84d9e14"
+    },
+    "src/lasco/normalization.py": {
+      "source": "experiments/clean_dataset_v1/dataset.py",
+      "source_sha256": "5d0221c427a574010c786230b2b978b1fdedce1ce7ac446a92c31fe5d8dc3aa1",
+      "bundled_sha256": "da1327df391caf93f12c3ed14a59c84df38289e5da0cc6e61e593e37762790d3"
+    },
+    "src/lasco/calibration.py": {
+      "source": "experiments/clean_dataset_v1/prepare.py",
+      "source_sha256": "722baeec9176ebf9aa1822a457b5ac9892df7c2a57216afd470702cbca700a65",
+      "bundled_sha256": "f419bc5cc1704ea197ded8af1f23b25db89368ed3cb4c453b6bb880ee699a700"
+    }
+  },
+  "calibration_manifest_sha256": "c3c6cee48313bdf99c5e0cde38e5d9201f25f969a389769bb87b72bc245f97ce",
+  "runtime_files": {
+    "src/lasco/transport.py": "1b31599ce2a6087c717bfb963ad9839f19bd0a0f7bbde4d6344cd5e4ca0da107",
+    "src/lasco/context_model.py": "b0254f8d99fbf2e759e5a7c688b16751d1cf8c4ca178c604684393001d3d011e",
+    "src/lasco/__init__.py": "1b2d7408d69ab3bd46f126eef091171b46420bfb27b0e658d30ffa547d785bdf",
+    "src/lasco/native.py": "80398fa576a0ebed044b04022c4eb695b59053b9aafd52e0275acd4dc84d9e14",
+    "src/lasco/model.py": "bfe32314e782f578bf4ea3b30b7ca537a76d96b06c9319dceea3be9c3d3bdc5d",
+    "src/lasco/assets.py": "6cb68ec6d62815e55597aee92fd0cb4f2b65f4dea93a7b051ebc2d167739ca22",
+    "src/lasco/geometry.py": "b9575dd5a8263fb9f005496a9defb154db3de8b6eea867f930b2d198773d79d5",
+    "src/lasco/normalization.py": "da1327df391caf93f12c3ed14a59c84df38289e5da0cc6e61e593e37762790d3",
+    "src/lasco/calibration.py": "f419bc5cc1704ea197ded8af1f23b25db89368ed3cb4c453b6bb880ee699a700",
+    "src/lasco/reference_math/lasco_astrometry.py": "540dfd6eec329e18ac8753691c036b392b02e6b1830e9501f0aeab8d8bb0fc23",
+    "src/lasco/reference_math/lasco_wcs.py": "ae63552ad588f6b649de8fcbdce3c3b75857f3f471e2d5ed7ad9f430e6afefec",
+    "src/lasco/reference_math/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/lasco/reference_math/pointing.py": "0f1682ab0f16f0296b69c96ba1bddc0a2fa837cfa394b7e6d91b1f1b7e63701b",
+    "src/lasco/reference_math/lasco_spatial.py": "cf6601e93b85c0c1b26e824ef87799c8549e3d6f379c8c747e26f24324b13f12",
+    "src/lasco/reference_math/imagery.py": "ec7cfc85f9163e2daf2875757ad9d6addc9e9aeb6a9acfedb31d0c4d12ef5ba9",
+    "src/lasco/reference_math/lasco_calibration.py": "cc95b98c992ca2117d3c97b0c12eae864d35962e8bcbc23fe403b0d933086932",
+    "src/lasco/rife_signed/refine.py": "73c9d19f596c7df7e29e47d3290fc549342f9ddc6ae42088a78c9b676492a674",
+    "src/lasco/rife_signed/__init__.py": "f4617676e5bb8c47b39e54850d4f0526f2f0003ccf7a08709a8d450bc8224843",
+    "src/lasco/rife_signed/IFNet_m.py": "4fa4d84daa1c510d363d3642f5d1edf501c2bd86e3c965e0713483197f6eedc2",
+    "src/lasco/rife_signed/operators.py": "aff21e9d270b5f347aac912123211821ddb0ff7d1ab1719654d632c93e7c5dea",
+    "src/lasco/pointing_policy.py": "d11675ed85c374e6ad3af6b437196201cc88ef5119053f05c2bcfbfa7c461b1b",
+    "src/lasco/provisional.py": "5c1c1b57b82f2e1456a8e29f308bfb3a2af57e03efff4fc86a19ab1be0e03398"
+  },
+  "updated_utc": "2026-12-02T20:14:30.574970+00:00",
+  "recommendation_report": {
+    "source_project_relative_path": "speed500_convergence_results/recommended_models.json",
+    "sha256": "bba8fe5553e41bc2a012897bfacb332fe548658c4d9ffb2a496649425274d4e0",
+    "C2": "retained raw specialization checkpoint at6000updates",
+    "C3": "continued>800control,60000comparative-stageupdates,EMA"
+  }
+}

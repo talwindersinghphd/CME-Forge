@@ -1,0 +1,56 @@
+{
+  "purpose": "Offline COR1 beacon calibration, full-field preparation and bundled full-field model reference outputs",
+  "cases": [
+    {
+      "name": "a_before_flip",
+      "path": "a_before_flip.npz",
+      "sha256": "3661a90711277659a335c948071a933129851fec11cc86136fb3f6dd68c00856",
+      "bytes": 1093604,
+      "spacecraft": "A",
+      "year": 2010,
+      "beacon_exposures": 6,
+      "source_sha256": [
+        "ff832ccb203a7cf380621ecd2980e829204726f45d0ba4467adb229ce8f89915",
+        "f76223c8d2b581c1b187e50b7a1f484e94a535195caff598023c89d3ed7e3797",
+        "d834f349f956f8ea5b4c437a3e810607ee0fba4926f82b98f02f9a882f414e4e",
+        "eb66d041a0193520da4c5c6cfbdc66a38624a7794ab295a97cb11ee51c0c31fa",
+        "22e8f90f250f65022728e16038761528c8bb8af2d06a9d657c45beec2298e2e6",
+        "305beb3d1a1b3d3704ecd88e497325cc66211d14f0547b23d950f2e2a0318f64"
+      ]
+    },
+    {
+      "name": "a_after_flip",
+      "path": "a_after_flip.npz",
+      "sha256": "cfbefb7ac1b1e692a368a6b4fe352abc7be03afb18b20da02e40ff6d240dcbe1",
+      "bytes": 1104059,
+      "spacecraft": "A",
+      "year": 2022,
+      "beacon_exposures": 6,
+      "source_sha256": [
+        "93c8ccca9da3697665e7d731ae5d21edf6b507fbb3da9949ee28321c5de1c52f",
+        "f31d1179b0e0d20536386c6b6ead089ca1047cf72c00cae454411b075dc812ec",
+        "27724f6306a7ca43308ef411b49ce79abb9ad66c23c213b14f67e338df1fcb5f",
+        "706da0d27fb8304eb0eac162aa6b008c1278f4e509e0cff2874b91b2bfea9a46",
+        "b3229ab871f90eefb01376b9edea8b672e81fdf42a72b841d6af8e1fc6a926e6",
+        "d0d2a6f6ecc0fba2e764126370c290ae28bd8f77d1e59ada4f406ef415db1731"
+      ]
+    },
+    {
+      "name": "b",
+      "path": "b.npz",
+      "sha256": "799d2f1dd6eef3bc1ce8d58af1550387fcf06ea5b00ccfad9d55d6ea83056a9a",
+      "bytes": 1218811,
+      "spacecraft": "B",
+      "year": 2008,
+      "beacon_exposures": 6,
+      "source_sha256": [
+        "741342e9249afc7544a2195f745764704f8006ea595d4d7994b905e9d74a6265",
+        "7032dc96983e1323b98ab962432437e075a1b8f522902ea9d584dd914c34b165",
+        "956a9c5b53c77a030f8fd2673e4daf141e749c903160f5c1bed505c516594f27",
+        "acdfe59ac62cb7ea3033d1112d762644ce29f87bb3e6e0ebcb4f4145aa4e49b7",
+        "0d722c2517e1f976f473284759e0a651be60c4bdad3ee25bba6c9090d3090e0d",
+        "9e709fe59935a385a95bfdfc5db112f35c5e6e6f0cf6045f9f94ee27deeb8c45"
+      ]
+    }
+  ]
+}

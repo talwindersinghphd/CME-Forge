@@ -1,0 +1,6 @@
+models/**/*.pt binary
+models/lasco_calibration/*.gz binary
+src/cor2/*.npz binary
+src/cor1/*.npz binary
+models/cor1_beacon_fluxflow_4x/validation/*.npz binary
+src/cor1/fixtures/*.npz binary

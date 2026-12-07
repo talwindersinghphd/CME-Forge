@@ -1,0 +1,80 @@
+CME-Forge — Coronal mass ejection analysis and 3D reconstruction
+
+CME-Forge combines STEREO COR1/COR2 beacon enhancement, SOHO/LASCO C2 and C3
+temporal interpolation, GCS and cone fitting and deformation, outline-based
+uncertainty ensembles, and prescribed GCS magnetic fields.
+
+Copyright and scientific attribution
+
+The manual GCS interface and reference geometry derive from Johan von Forstner's
+MIT-licensed gcs_python: https://github.com/johan12345/gcs_python
+Copyright (c) 2020 Johan von Forstner. See LICENSE.
+
+The geometry follows the graduated cylindrical shell model of Thernisien and
+the SolarSoft GCS routines referenced in src/geometry.py.
+
+The cone uses the Bernoulli-lemniscate geometry from NOAA SWPC's public
+PyCAT prototype (cat-proto.js, f4169a0). See src/shape_models.py.
+
+Talwinder Singh's additions include outline-based GCS uncertainty searches,
+smooth volume deformations, ensemble workflows and magnetic visualization.
+The COR1 beacon model, runtime and validation bundle are by Talwinder Singh.
+COR1 radiometric procedures and calibration data follow the SolarSoft SECCHI
+COR1_CALIBRATE, GET_CALFAC, GET_CALIMG and GET_SMASK routines. Their source and
+data hashes are retained in models/cor1_beacon_fluxflow_4x/calibration_manifest.json.
+The magnetic prescription extends Vandas & Romashets (2017), A&A 608 A118,
+https://doi.org/10.1051/0004-6361/201731412 through a flux-preserving Piola map.
+
+Historical GCS proposal data derive from the matched-event records used by
+Singh et al. (2022), ApJ 933, 123, https://doi.org/10.3847/1538-4357/ac73f3.
+Source checksums, exclusions and angular conventions are retained in
+src/historical_gcs_proposals.json. Original workbooks are not distributed.
+
+The bundled 2012-07-12 observations and README screenshots use STEREO/SECCHI
+COR2 data (NRL) retrieved through Helioviewer. The example manifest records
+source IDs, observation times and checksums. Processed maps are standardized
+pre-event image differences with their original observer metadata. The software
+license does not claim ownership of third-party solar observations.
+
+STEREO COR2 beacon enhancement uses Talwinder Singh's FluxFlow adaptation and
+residual regression model. The checkpoints and provenance are in
+models/cor2_beacon_fluxflow_4x/ and models/cor2_beacon_regression/.
+The FluxFlow adaptation follows Liu et al., https://arxiv.org/abs/2605.03749.
+The Python COR2 calibration uses instrument measurements and conventions from
+SolarSoft SECCHI (NRL/NASA). The derived calibration tables and source
+checksums are described in docs/cor2_calibration.md. The software license does
+not claim ownership of the third-party calibration tables.
+
+LASCO temporal interpolation uses Talwinder Singh's camera-specific
+c2_speed800_v1_joint and c3_speed800_v1_joint checkpoints. The repository exports
+the exact selected inference tensors, without optimizer state or alternate
+training checkpoints. models/manifest.json retains the original checkpoint
+checksums, exported checksums, tensor identities and source provenance.
+
+The periodic motion architecture derives from Megvii's MIT-licensed RIFE_m
+(https://github.com/hzwer/ECCV2022-RIFE), adapted for periodic position angle,
+nonperiodic radius and source-brightness transport. The upstream license is
+retained in src/lasco/rife_signed/LICENSE. Generated frames remain predictions.
+
+Observations for the additional instruments are retrieved at run time from their
+public archives and are not distributed: PSP/WISPR (NRL, wispr.nrl.navy.mil),
+Solar Orbiter Metis and SoloHI (ESA Solar Orbiter Archive), Proba-3/ASPIICS
+(ASPIICS Science Operations Centre, Royal Observatory of Belgium) and STEREO
+SECCHI HI Level-2 background-subtracted products (UKSSDC/RAL processing via the
+STEREO Science Center). Their display filter follows the normalizing radial
+graded filter of Morgan, Habbal & Woo (2006), Sol. Phys. 236, 263, applied in
+elongation. The software license does not claim ownership of these data.
+
+LASCO calibration/pointing tables are sourced from SOHO/LASCO SolarSoft (NRL).
+src/lasco/pointing_policy.py extends two acceptance gates of the bundled reference recipe,
+which itself is unchanged: C2 pointing is accepted through the last published table row
+(2024-12-31, NRL's c2_240516_241231 supplement), and table gaps of up to 24 h are accepted
+when both ends agree. NRL's certified last days (c2_c3_last_post_recovery_day.sav) are
+retained in the provenance of every image. src/lasco/provisional.py substitutes measured
+estimates for NRL corrections not yet published (quicklook raw data from the SOHO quicklook
+archive, exposure factors, clock and pointing). Each substitution is recorded with the
+product.
+models/lasco_calibration/manifest.json records the original SolarSoft URLs and
+checksums alongside losslessly compressed copies. The Python reference math
+preserves the source-traced calibration recipe used for these trained models.
+The software license does not claim ownership of those third-party data tables.

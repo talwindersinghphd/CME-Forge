@@ -1,0 +1,9 @@
+name: CME-Forge
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - openjpeg>=2.4
+  - pip:
+      - -r requirements.txt

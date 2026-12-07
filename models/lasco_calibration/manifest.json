@@ -1,0 +1,95 @@
+{
+  "format": "dgcs-lasco-calibration-v1",
+  "assets": {
+    "C2_inverse_vignetting": {
+      "path": "c2vig_final.fts.gz",
+      "filename": "c2vig_final.fts",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c2vig_final.fts",
+      "sha256": "99d4dc536f24264d292f51bf83854093271b3a5086a81971acd51850c5b32875",
+      "bytes": 4199040,
+      "compressed_sha256": "0cb3fc261c0638571919e5ae340a071e440917d36a161540a65994b699080df8",
+      "compressed_bytes": 3350552
+    },
+    "C3_vignette": {
+      "path": "c3vig_postint_final.fts.gz",
+      "filename": "c3vig_postint_final.fts",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c3vig_postint_final.fts",
+      "sha256": "3839ec136c1dc247b19b5ba4946528923f1d79ececb6aeb3c9613f9f3f7549bf",
+      "bytes": 4199040,
+      "compressed_sha256": "e51b399c6b889e3d334f0f28824f3fb4cb5ff0ce30db38de8b81c35b8f9374d1",
+      "compressed_bytes": 943027
+    },
+    "C3_pre_vignette": {
+      "path": "c3vig_preint_final.fts.gz",
+      "filename": "c3vig_preint_final.fts",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c3vig_preint_final.fts",
+      "sha256": "57c6cbb189b2aae90cb0592721e9978cdbc3cb76e0e9e5bb29554f684e30d6d6",
+      "bytes": 4199040,
+      "compressed_sha256": "eec74d931f46df07dbb5028be44f756d7b8626e22d1528ce249f353f27caf6fe",
+      "compressed_bytes": 942688
+    },
+    "C3_ramp": {
+      "path": "C3ramp.fts.gz",
+      "filename": "C3ramp.fts",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/C3ramp.fts",
+      "sha256": "b609b4b57b96c006f59ac0cee1d4228cbcdc139ce2d512b6e120be81934460c2",
+      "bytes": 4199040,
+      "compressed_sha256": "f097ec1599674c5cc77a1fd51969be89d95e27e012e348648259b86e870132c3",
+      "compressed_bytes": 3109100
+    },
+    "C3_mask": {
+      "path": "c3_cl_mask_lvl1.fts.gz",
+      "filename": "c3_cl_mask_lvl1.fts",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c3_cl_mask_lvl1.fts",
+      "sha256": "a7336f919ceacaa316848b4bee3f52def3d2b0ab7eff32f91b1e93ac8e369536",
+      "bytes": 1054080,
+      "compressed_sha256": "80bdc3bb7a891cd77bc6958553488b159785e6496c6077637763414c8a6630b4",
+      "compressed_bytes": 4804
+    },
+    "TIME_DIFF": {
+      "path": "TIME_DIFF.DAT.gz",
+      "filename": "TIME_DIFF.DAT",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/TIME_DIFF.DAT",
+      "sha256": "783495d7b6da1bedaae3c5667205ad5b5284990f73800dba39e8881527a6ba14",
+      "bytes": 12424896,
+      "compressed_sha256": "f6f1a8f7e8502c6d45c9bdfcff513ed9d8b990f2d17c7ff2574ed4b973c48468",
+      "compressed_bytes": 6016890
+    },
+    "C2_median_stellar_pointing": {
+      "path": "c2_post_recovery_adj_xyr_medv2.sav.gz",
+      "filename": "c2_post_recovery_adj_xyr_medv2.sav",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c2_post_recovery_adj_xyr_medv2.sav",
+      "sha256": "f9ab30601f633b6645f1ff40412959dea9c7eb59707499ece831752038eee011",
+      "bytes": 63494316,
+      "compressed_sha256": "12bab48ed219df42faa478a0b5447a66ce96f6bc3562851046e817dbc9892a63",
+      "compressed_bytes": 20993243
+    },
+    "C3_pointing": {
+      "path": "c3_post_recovery_adj_xyr_medv2.sav.gz",
+      "filename": "c3_post_recovery_adj_xyr_medv2.sav",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/data/calib/c3_post_recovery_adj_xyr_medv2.sav",
+      "sha256": "8e72f8ea828d15e7423e9ccadf852572ad6f45d2de73f890ebd0591f35cf77ae",
+      "bytes": 56209916,
+      "compressed_sha256": "9da122b2b6db9c774a0a079f9e73598e0ec600980ba7c8d0b5d6d69781b7baa7",
+      "compressed_bytes": 18465128
+    },
+    "occulter_center": {
+      "path": "occulter_center.dat.gz",
+      "filename": "occulter_center.dat",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/convert/occulter_center.dat",
+      "sha256": "d0bb0a331aa9d5ec9888bce30566ba0628fcea021ee0202e8da1af92f5a4aa7e",
+      "bytes": 823,
+      "compressed_sha256": "f47c75157cc2db80af902de11f9b74b8a192e1dabda6baee41a1361221d1408d",
+      "compressed_bytes": 247
+    },
+    "C3_occulter_center": {
+      "path": "c3_occltr_cntr.dat.gz",
+      "filename": "c3_occltr_cntr.dat",
+      "url": "https://soho.nascom.nasa.gov/solarsoft/soho/lasco/lasco/convert/c3_occltr_cntr.dat",
+      "sha256": "e85a1232cdf4718fa213112ead5921e8882726b5d2c62ab9fe1dedf9bd1544e7",
+      "bytes": 241,
+      "compressed_sha256": "220763abf0c8f82706a095ed0c4c64fa8cff907d8ca215bdcc1cab0e9c56a27b",
+      "compressed_bytes": 138
+    }
+  }
+}

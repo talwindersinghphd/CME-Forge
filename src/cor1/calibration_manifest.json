@@ -1,0 +1,47 @@
+{
+  "table_path": "src/cor1/secchi_cor1_tables.npz",
+  "table_sha256": "cbd7701b7fe2caa73a77326d2c625fab18284cd07a7e797aa62f542b562a6b7e",
+  "table_bytes": 2614478,
+  "profiles": [
+    "A",
+    "A_flip",
+    "B"
+  ],
+  "native_widths": [
+    128,
+    256,
+    512
+  ],
+  "source_assets": [
+    {
+      "name": "20090723_flatfd_fCc1A.fts",
+      "sha256": "d48ebb79e6784525dcfe36c7d86067f9c47eb0e709969729421d6a598e786246",
+      "bytes": 16781760,
+      "url": "https://soho.nascom.nasa.gov/solarsoft/stereo/secchi/calibration/20090723_flatfd_fCc1A.fts"
+    },
+    {
+      "name": "20090723_flatfd_fCc1B.fts",
+      "sha256": "43766d81b82654ab6e741d6e68dfdb8ad5ef6642facbaf4e09f48018b67488a2",
+      "bytes": 16781760,
+      "url": "https://soho.nascom.nasa.gov/solarsoft/stereo/secchi/calibration/20090723_flatfd_fCc1B.fts"
+    },
+    {
+      "name": "cor1_mask.fts",
+      "sha256": "7c8912729af72a1175006bb6dbc886ed624b29d699c68a6561b64f00efef193c",
+      "bytes": 16781760,
+      "url": "https://soho.nascom.nasa.gov/solarsoft/stereo/secchi/calibration/cor1_mask.fts"
+    }
+  ],
+  "source_code_sha256": {
+    "cor/cor1_calibrate.pro": "5edc6c7c34c3084ce0346e7de60719e9afe2e94468a664a8ae746cc6cf2b6dd9",
+    "cor/cor_prep.pro": "be2e5962432cab5a7c51f250cbdbbc57ff448ed62e992b485fe4516a13cc15b2",
+    "get_calimg.pro": "9173f9a1227caf3798c9e92634a187cb96f2d462359cc0ac91798e63831250ed",
+    "get_smask.pro": "75ebc88ce44cdea993b69bc152d9982e3133f1a4b9ae90ba462f6052f7ea5b6e",
+    "scc_sebip.pro": "62d24e005d56e38418557d9cbdbd8e91a054c46b64109578f44296dbf04af5d5",
+    "get_biasmean.pro": "7ccd0206d82c86627268e9ed3c04867dc0599057d2a33d2ec723a9a90e04c1f4",
+    "get_calfac.pro": "664643e1b29552f9ecd859c1bd33cbcb542bb4bfd2d9fe44518d86c627afd618",
+    "get_exptime.pro": "ba7ac78bc1192d3bcf9eb7b89078b4cc06e3714c338420ade839c0e8b18855f8",
+    "sccrorigin.pro": "7bd9c74263390401c18969d61df2632d8487db30fb998f0ad8e6cb3e02fc2361"
+  },
+  "export": "Official GET_CALIMG and GET_SMASK; float32 flat fields and Boolean masks without quantization"
+}

@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv
+.venv_studio/
+venv/
+.env
+*.log
+.pytest_cache/
+.mypy_cache/
+sessions/
+data/cache/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+
+outputs/
+validation_outputs/
+.runtime/
+PAUSED_CHECKPOINT.md
+
+# Local development material is kept outside the public source tree.
+tests/
+tools/
+/papers/
