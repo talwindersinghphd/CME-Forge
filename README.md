@@ -21,6 +21,8 @@ cyan the traced outlines.</sub>
   public archives automatically, or load from local FITS files.
 - **Machine-learning image enhancement**: low-resolution STEREO Beacon and Science images
   are restored with bundled full-field models.
+- **Image appearance**: brightness and contrast for every panel, set separately for each
+  camera of a merged panel and for STEREO Science and Beacon.
 - **LASCO time interpolation**: predicts C2 and C3 frames at the exact event time from
   the exposures before and after it.
 - **Merged cameras**: shows C2+C3 or COR1+COR2 as one panel on a shared grid.
@@ -95,7 +97,28 @@ In this event the Beacon background is 42 minutes late, and the panel title flag
 red. See [full-field enhancement](docs/full_field_enhancement.md), and the
 [COR1](docs/cor1_calibration.md) and [COR2](docs/cor2_calibration.md) calibration notes.
 
-### 3. Interpolate LASCO frames to the event time
+### 3. Adjust brightness and contrast
+
+A faint CME often needs more contrast before you can trace it. **Image appearance** gives
+every panel its own brightness and contrast sliders, with contrast from 10% to 500%.
+
+- A merged panel has a separate pair for each camera, because COR1 and COR2 (or C2 and C3)
+  need different stretches.
+- STEREO panels keep separate settings for Science and for Beacon. Enhanced Science uses
+  the Science settings, and Enhanced Beacon uses the Beacon settings.
+
+The settings are saved with the session, and **Reset this image** restores the defaults.
+For this event, both Beacon and Science needed more contrast. The panels in this README
+use the settings below.
+
+![Default and raised contrast: STEREO-B Science (COR1 445%, COR2 159%) and STEREO-A Beacon (COR1 463%, COR2 315%)](docs/images/contrast.png)
+
+<sub>Left to right: STEREO-B Science at default contrast, then raised; STEREO-A Beacon at
+default contrast, then raised.</sub>
+
+<img src="docs/images/image-appearance.png" alt="Image appearance dialog with COR1 and COR2 sliders for the STEREO-A Beacon and STEREO-B Science panels" width="40%">
+
+### 4. Interpolate LASCO frames to the event time
 
 LASCO exposures rarely match the STEREO times. **Interpolated** uses the bracketing
 exposures to predict the C2 and C3 images at the event UTC. Here, C2 22:21→22:33 and
@@ -107,7 +130,7 @@ C3 22:15→22:27 give a frame at 22:24, the STEREO time. Predicted frames are la
 The bundled models were trained on CMEs faster than 800 km/s. Accuracy on other CMEs has
 not been established.
 
-### 4. Tie points across views
+### 5. Tie points across views
 
 Turn on **Tie point** and click a feature in one view. Its line of sight appears in magenta
 in every other view, and the same feature must lie somewhere along that line. Here, a point
@@ -116,7 +139,7 @@ SOHO, so the three outlines follow the same structure.
 
 ![Tie point: a click on the STEREO-A front draws its line of sight in STEREO-B and SOHO](docs/images/tie-point.png)
 
-### 5. GCS and cone models
+### 6. GCS and cone models
 
 Choose the model in Event setup:
 
@@ -131,7 +154,7 @@ GCS has a magnetic field.
 
 ![The 2010-08-31 CME fitted with GCS (left) and with a cone (right)](docs/images/models-3d.png)
 
-### 6. Automatic fitting
+### 7. Automatic fitting
 
 Trace the visible CME edge in each view, marking clear and uncertain segments, then click
 **Find best-fit GCS** (or **Find best-fit Cone**). The search:
@@ -144,7 +167,7 @@ The best checked fit becomes **Seed**, the reference for the steps that follow.
 
 ![Traced outlines (cyan) and the best-fit GCS (green) in all three views](docs/images/fit-outlines.png)
 
-### 7. Uncertainty ensembles and histograms
+### 8. Uncertainty ensembles and histograms
 
 **Get GCS ensembles…** searches the parameter ranges for shapes whose projections stay
 within the outline allowances, until it has the number of members you asked for. For this
@@ -155,14 +178,14 @@ histogram** gives each parameter's distribution, with the Seed fit marked as a d
 
 <img src="docs/images/histograms.png" alt="Histograms of the six GCS parameters across the ensemble" width="70%">
 
-### 8. Deform the shapes
+### 9. Deform the shapes
 
 **Deform GCS shape** fits a smooth deformation of each member's volume to the outlines,
 keeping its GCS parameters fixed. The deformation works from coarse to fine controls, and
 the map is certified one-to-one, so the volume never folds over itself. The orange shape
 (top of this page) follows the traced edges where the regular GCS shell (green) cannot.
 
-### 9. Bulk properties after deformation
+### 10. Bulk properties after deformation
 
 Choosing **Bulk shape parameters** in the histogram window compares measured properties of
 the original and deformed volumes: bulk latitude and longitude, leading height, tilt and
@@ -171,7 +194,7 @@ about 61° to about 73° and reduces its tilt from about 62° to about 47°.
 
 <img src="docs/images/bulk-histograms.png" alt="Bulk shape parameters of 100 original GCS and 100 deformed members" width="70%">
 
-### 10. Magnetic field
+### 11. Magnetic field
 
 Set the poloidal and toroidal flux, helicity sign, axial polarity and front-to-legs winding
 ratio in Event setup. Here they are 9 × 10²¹ Mx, 3 × 10²¹ Mx, +1, +1 and 3. CME-Forge then
@@ -182,7 +205,7 @@ be shown on the coronagraph images (**View → Field lines on images**) and in *
 
 The fluxes are prescribed by the user, not inferred from the images.
 
-### 11. Save and export
+### 12. Save and export
 
 **Save Session** keeps the outlines, fits, members and display settings, ready to
 reopen. **Export** writes **shapes only**, **magnetic fields only**, or **both** for every
